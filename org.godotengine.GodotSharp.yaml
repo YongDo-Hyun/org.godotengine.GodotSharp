@@ -1,11 +1,11 @@
 app-id: org.godotengine.GodotSharp
 runtime: org.freedesktop.Sdk
-runtime-version: "23.08"
+runtime-version: "26.08"
 sdk: org.freedesktop.Sdk
 add-extensions:
   org.freedesktop.Sdk.Extension.openjdk17:
     directory: jdk
-    version: "23.08"
+    version: "26.08"
     no-autodownload: false
     autodelete: false
 sdk-extensions:
